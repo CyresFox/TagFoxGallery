@@ -2,6 +2,8 @@
 
 TagFoxGallery is a free, portable Windows gallery for images and videos from compatible Booru websites. You can search by tags, mark posts locally, create collections, and download original files. On supported sites, you can also sync favorites with your account.
 
+<img src="screenshots/Screen01.png" alt="TagFoxGallery main window" width="500"> <img src="screenshots/Screen03.png" alt="TagFoxGallery main window" width="500">
+
 ## System requirements
 
 - Windows x64. A currently supported version of Windows 11 is recommended.
